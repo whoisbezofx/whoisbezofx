@@ -6,4 +6,4 @@
 
 ## 🌐 **SOZIALE**
 
-[Flux0 Network](https://flux0.dev) | [Vreo | Discord Bot](https://vreo.app) | [Discord](https://discord.gg/flux-network)
+[Flux0 Network](https://flux0.dev) | [Vreo - Discord Bot](https://vreo.app) | [Discord](https://discord.gg/flux-network)
